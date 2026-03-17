@@ -12,4 +12,4 @@ jobs:
     steps:
       - name: Ping Streamlit App
         run: |
-          curl -I https://nama-app.streamlit.app
+          curl -I https://bpjsdashboard-int.streamlit.app/
